@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dream Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Dream Travel Planner</h1>
+        <p>Plan your next trip with ease</p>
+    </header>
+
+    <section class="places">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="ooty.jpg" alt="Ooty">
+                <h3>Ooty</h3>
+                <p>Enjoy the beautiful hills and cool weather.</p>
+            </div>
+
+            <div class="card">
+                <img src="goa.jpg" alt="Goa">
+                <h3>Goa</h3>
+                <p>Relax at the beaches and enjoy nightlife.</p>
+            </div>
+
+            <div class="card">
+                <img src="kerela.jpg" alt="Kerala">
+                <h3>Kerala</h3>
+                <p>Explore backwaters and natural beauty.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="budget">
+
+        <h2>Trip Budget Calculator</h2>
+
+        <input type="number" id="travel" placeholder="Travel Cost">
+
+        <input type="number" id="hotel" placeholder="Hotel Cost">
+
+        <input type="number" id="food" placeholder="Food Cost">
+
+        <button onclick="calculateBudget()">
+            Calculate Budget
+        </button>
+
+        <h3 id="total"></h3>
+
+    </section>
+
+    <section class="checklist">
+
+        <h2>Trip Checklist</h2>
+
+        <input type="text" id="itemInput" placeholder="Add Item">
+
+        <button onclick="addItem()">
+            Add Item
+        </button>
+
+        <ul id="list"></ul>
+
+    </section>
+
+    <section class="contact">
+
+        <h2>Contact Us</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <input type="email" id="email" placeholder="Your Email">
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
